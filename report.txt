@@ -1,0 +1,7 @@
+title: Проверка GigaChat
+uniqueness: 98%
+changedRatio: 84%
+words: 69
+missing: []
+blocks: 2
+markedSegments: 3
